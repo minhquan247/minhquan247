@@ -1111,5 +1111,3 @@ Mình sẵn sàng trao đổi và hợp tác trong các dự án liên quan đ�
 <p><strong>Cảm ơn bạn đã ghé thăm GitHub Profile của mình.</strong></p>
 
 </div>
-
-<!-- rev-10 -->
